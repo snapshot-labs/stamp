@@ -66,7 +66,7 @@ async function getOffchainProperty(
     }`,
     { id },
     {
-      headers: { 'x-api-key': process.env.HUB_API_KEY }
+      headers: { 'x-api-key': process.env.KEYCARD_API_KEY }
     }
   );
 

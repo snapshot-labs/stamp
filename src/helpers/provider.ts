@@ -6,12 +6,13 @@ const DEFAULT_PROVIDER_TIMEOUT = 5e3;
 
 export function getProviderOptions(timeout = DEFAULT_PROVIDER_TIMEOUT): {
   broviderUrl: string;
-  clientName: string;
+  apiKey?: string;
   timeout: number;
 } {
   return {
     broviderUrl: process.env.BROVIDER_URL || 'https://rpc.brovider.xyz',
-    clientName: 'stamp',
+    // Keycard key of this service, so brovider knows the requests are ours
+    apiKey: process.env.KEYCARD_API_KEY,
     timeout
   };
 }
