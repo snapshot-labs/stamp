@@ -18,7 +18,7 @@ export async function lookupAddresses(addresses: Address[]): Promise<Record<Addr
     }`,
     { addresses },
     {
-      headers: { 'x-api-key': process.env.HUB_API_KEY }
+      headers: { 'x-api-key': process.env.KEYCARD_API_KEY }
     }
   );
 
